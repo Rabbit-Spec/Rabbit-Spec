@@ -13,6 +13,12 @@
 
 # 🚀 正在进行的项目
 
+### [🐇 macOS-SysPulse](https://github.com/Rabbit-Spec/macOS-SysPulse)
+**专为 macOS 打造的原生智能系统管家**
+* **原生底层遥测**：基于 Swift 6 与 IOKit / AppleSMC 原生构建，零后台驻留负担，毫秒级精准采集 CPU 能效核/性能核拓扑、真实风扇转速、电池健康及蓝牙外设电量。
+* **液态玻璃 UI**：深度融合 macOS Liquid Glass 视觉语言与微动效交互，提供主控工作台与灵动兔子菜单栏快捷弹窗双形态无缝切换。
+* **全维空间治理**：内置智能垃圾清理、应用深度卸载及可视化磁盘空间分析，打造纯粹、克制的系统维护体验。
+
 ### [🎨 ASUS_Router_Icon](https://github.com/Rabbit-Spec/ASUS_Router_Icon)
 **为「华硕路由器App」量身定制的设备图标库**
 * 已创作超过 **180+** 个精美图标，旨在提升华硕路由器后台设备管理的视觉一致性。
