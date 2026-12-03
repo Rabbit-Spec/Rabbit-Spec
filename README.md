@@ -19,11 +19,6 @@
 * **液态玻璃 UI**：深度融合 macOS Liquid Glass 视觉语言与微动效交互，提供主控工作台与灵动兔子菜单栏快捷弹窗双形态无缝切换。
 * **全维空间治理**：内置智能垃圾清理、应用深度卸载及可视化磁盘空间分析，打造纯粹、克制的系统维护体验。
 
-### [🎨 ASUS_Router_Icon](https://github.com/Rabbit-Spec/ASUS_Router_Icon)
-**为「华硕路由器App」量身定制的设备图标库**
-* 已创作超过 **180+** 个精美图标，旨在提升华硕路由器后台设备管理的视觉一致性。
-* 覆盖从移动端、PC 硬件到各类智能家居设备。
-
 ### [🌊 Surge Conf & Scripts](https://github.com/Rabbit-Spec/Surge)
 **极致的 Surge 配置体验方案**
 * **自用精简配置**：深度优化配置文件，平衡性能与分流精度。
@@ -36,27 +31,36 @@
 * **跨平台兼容**：深度适配多款主流 Clash 核心及客户端，针对不同系统环境提供一致性的极致分流体验。
 * **纯净高效**：专注低延迟与高吞吐量，实现国内外流量的精准分流。
 
+### 🎮 Portal-High-Bitrate（[macOS 客户端](https://github.com/Rabbit-Spec/Portal-High-Bitrate-macOS) ｜ [Docker 容器版](https://github.com/Rabbit-Spec/Portal-High-Bitrate-Docker)）
+**解锁 PS Portal 局域网串流码率上限，提供 Mac 桌面端与 NAS / 软路由容器版**
+* **三档高码率切换**：突破默认约 15 Mbps 的串流限制，支持 65 / 100 / 200 Mbps 三档画质切换，改善高动态画面模糊与色块，无需破解设备。
+* **自动待命与画面直连**：开启后后台静默待命，拿起 PS Portal 连接 PS5 即自动生效；串流画面在 PS5 与掌机之间直接传输，不增加延迟。
+* **跨平台支持**：内置局域网设备扫描与状态记忆，支持 macOS 独立应用，以及 Docker 容器运行。
+
+### [🎨 ASUS_Router_Icon](https://github.com/Rabbit-Spec/ASUS_Router_Icon)
+**为「华硕路由器 App」整理的第三方设备高清图标库**
+* 已收录 **230+** 张统一留白比例的设备图标，告别后台列表清一色的默认灰色方块。
+* 覆盖手机电脑、游戏主机、全屋智能家电及常用 NAS 虚拟机与容器服务。
+
 ### [🌐 iStoreOS_Flow](https://github.com/Rabbit-Spec/iStoreOS_Flow)
-**专为 iStoreOS (OpenWrt) 打造的 HomeAssistant 全能极简监控面板**
-* **原生高效采集**：基于免密 SSH 与原生 ubus 数据总线，彻底告别低效文本截取，实现路由系统与网络状态的极低负载、毫秒级精准抓取。
-* **极简响应 UI**：深度定制 Mushroom 模块化网格布局与 Card-mod 样式，独创多物理硬盘自动轮播与物理网口可视化，打造硬核且优雅的实时看板。
-* **深度 HA 集成**：通过一键脚本全自动部署并无缝对接 JSON 数据流，提供从实时网速/温度监控到代理状态侦测及一键重启的全维度管理体验。
+**专为 iStoreOS (OpenWrt) 打造的 Home Assistant 监控面板**
+* **核心状态一览**：实时展示软路由网速、CPU 负载、温度、内存、在线设备数及外网延迟，自动兼容主路由与旁路由模式。
+* **实用运维细节**：支持多块硬盘容量自动轮播、网口插拔与协商速率（1G / 2.5G）查看、代理运行状态检测及面板一键重启。
 
 ### [⚡ ZTE-ModemFlow](https://github.com/Rabbit-Spec/ZTE-ModemFlow)
-**专为中兴 ZX279133 光猫设计的高级 Home Assistant 监控方案**
-* **极致采集逻辑**：基于单次 Telnet 会话及智能断行拼图算法，实现光猫硬件与链路状态的秒级精准抓取。
-* **冰霜玻璃 UI**：配套 Mushroom Glass 主题，专为手机小尺寸屏幕优化，打造具备高斯模糊玻璃质感的实时监控看板。
-* **深度 HA 集成**：通过标准的 JSON 数据流无缝对接 HomeAssistant，提供从 CPU/温度到 PON 物理纠错及一键重启的全维度控制体验。
+**专为中兴 ZX279133 光猫设计的 Home Assistant 状态看板**
+* **弱电箱状态可视化**：在面板直接查看接收光功率（dBm）、光纤错包数、CPU 占用、实时温度与可用内存，排查光纤衰减更直观。
+* **桥接开机自动对时**：检测到桥接光猫断电重启回退至 1970 年时自动同步北京时间，并提供手机端毛玻璃看板与远程重启开关。
 
 ### [🕒 ZTE-Modem-TimeSync-Shortcut](https://github.com/Rabbit-Spec/ZTE-Modem-TimeSync-Shortcut)
-**中兴光猫桥接模式时间同步自动化方案**
-* **解决痛点**：解决中兴光猫在桥接模式下无法同步时间（回滚至 1970 年）导致的日志混乱及异常重启问题。
-* **极致精准**：基于 macOS 快捷指令实现秒级对时，内置针对高性能终端的传输补偿逻辑。
+**中兴光猫桥接模式一键对时工具**
+* **解决日志时间错乱**：修复光猫改桥接后断电重启时间回退到 1970 年、导致后台日志时间线混乱的问题。
+* **跨平台一键同步**：提供 macOS 快捷指令与 Windows PowerShell 脚本，点按即可将电脑当前时间同步至光猫并弹出完成通知。
 
 ---
 
 # 📬 联系我
-* **GitHub**: [Rabbit-Spec](https://github.com/Rabbit-Spec)
-* **技术讨论**: 欢迎在 Issues 中交流关于Surge / Clash配置优化方案或增加华硕路由器第三方设备图标
+* **GitHub：** [Rabbit-Spec](https://github.com/Rabbit-Spec)
+* **Telegram：** [深巷有喵的频道](https://t.me/RabbitSpec)
 
 ---
