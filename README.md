@@ -13,7 +13,7 @@
 
 # 🚀 正在进行的项目
 
-### [🐇 macOS-SysPulse](https://github.com/Rabbit-Spec/macOS-SysPulse)
+### [🐇 SysPulse-macOS](https://github.com/Rabbit-Spec/SysPulse-macOS)
 **macOS 系统监控、清理维护与实用扩展工具箱**
 * **硬件与菜单栏监控**：实时查看 CPU、GPU、内存、温度、整机功耗、实时网速及蓝牙外设电量，支持风扇转速调节与合盖防休眠。
 * **日常清理与空间分析**：提供系统与开发缓存清理、18 项常规优化修复、应用卸载残留清理及磁盘大文件统计。
