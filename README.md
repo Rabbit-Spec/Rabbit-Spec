@@ -32,11 +32,13 @@
 * **纯净高效**：专注低延迟与高吞吐量，实现国内外流量的精准分流。
 
 ### 🎮 Portal-High-Bitrate
-（ [macOS 客户端](https://github.com/Rabbit-Spec/Portal-High-Bitrate-macOS) ｜ [Docker 容器版](https://github.com/Rabbit-Spec/Portal-High-Bitrate-Docker) ｜ [ASUSGO 路由器版](https://github.com/Rabbit-Spec/Portal-High-Bitrate-ASUSGO) ）<br>
-**解锁 PS Portal 局域网串流码率上限，提供 Mac 桌面端、Docker 容器版与 ASUSGO 路由器插件版**
-* **三档高码率切换**：突破默认约 15 Mbps 的串流限制，支持 65 / 100 / 200 Mbps 三档画质切换，改善高动态画面模糊与色块，无需破解设备。
-* **自动待命与画面直连**：开启后后台静默待命，拿起 PS Portal 连接 PS5 即自动生效；串流画面在 PS5 与掌机之间直接传输，不增加延迟。
-* **跨平台支持**：内置局域网设备扫描与状态记忆，支持 macOS 独立应用、Docker 容器，以及华硕官改（ASUSGO）软件中心插件运行。
+**解锁 PS Portal 局域网串流码率上限，提供 Mac 桌面端、Docker 容器版与 ASUSGO 路由器插件版**<br>
+[![macOS](https://img.shields.io/badge/macOS-客户端-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-macOS)
+[![Docker](https://img.shields.io/badge/Docker-容器版-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-Docker)
+[![ASUSGO](https://img.shields.io/badge/ASUSGO-路由器插件-D91E18?style=flat-square&logo=asus&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-ASUSGO)<br>
+- **三档高码率切换**：突破默认约 15 Mbps 限制，支持 65 / 100 / 200 Mbps 切换，改善高动态画面模糊与色块。
+- **自动待命与画面直连**：后台静默待命，连接 PS5 自动生效；串流数据直接传输，不增加延迟。
+- **设备发现与记忆**：内置局域网设备扫描与状态记忆，覆盖桌面端、NAS 容器与路由器常驻场景。
 
 ### [🎨 ASUS_Router_Icon](https://github.com/Rabbit-Spec/ASUS_Router_Icon)
 **为「华硕路由器 App」整理的第三方设备高清图标库**
