@@ -32,18 +32,23 @@
 * **纯净高效**：专注低延迟与高吞吐量，实现国内外流量的精准分流。
 
 ### 🎮 Portal-High-Bitrate
-**解锁 PS Portal 局域网串流码率上限，提供 Mac 桌面端、Docker 容器版与 ASUSGO 路由器插件版**<br>
+**解锁 PS Portal 局域网串流码率上限，提供 Mac 桌面端、Docker 容器版、ASUSGO 与 iStoreOS 路由器插件版**<br>
 [![macOS](https://img.shields.io/badge/macOS-客户端-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-macOS)
 [![Docker](https://img.shields.io/badge/Docker-容器版-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-Docker)
-[![ASUSGO](https://img.shields.io/badge/ASUSGO-路由器插件-D91E18?style=flat-square&logo=asus&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-ASUSGO)<br>
+[![ASUSGO](https://img.shields.io/badge/ASUSGO-路由器插件-D91E18?style=flat-square&logo=asus&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-ASUSGO)
+[![iStoreOS](https://img.shields.io/badge/iStoreOS-OpenWrt插件-00B4D8?style=flat-square&logo=openwrt&logoColor=white)](https://github.com/Rabbit-Spec/Portal-High-Bitrate-iStoreOS)<br>
 - **三档高码率切换**：突破默认约 15 Mbps 限制，支持 65 / 100 / 200 Mbps 切换，改善高动态画面模糊与色块。
 - **自动待命与画面直连**：后台静默待命，连接 PS5 自动生效；串流数据直接传输，不增加延迟。
 - **设备发现与记忆**：内置局域网设备扫描与状态记忆，覆盖桌面端、NAS 容器与路由器常驻场景。
 
-### [🎨 ASUS_Router_Icon](https://github.com/Rabbit-Spec/ASUS_Router_Icon)
-**为「华硕路由器 App」整理的第三方设备高清图标库**
-* 已收录 **230+** 张统一留白比例的设备图标，告别后台列表清一色的默认灰色方块。
-* 覆盖手机电脑、游戏主机、全屋智能家电及常用 NAS 虚拟机与容器服务。
+### 🎨 IconHub 图标补完计划 & 图标库
+**在线浏览并为华硕路由器、OpenWrt / iStoreOS 局域网设备补全自定义图标与备注**<br>
+[![ASUS_Router_Icon](https://img.shields.io/badge/Icons-5380%2B%20设备图库-0EA5E9?style=flat-square)](https://github.com/Rabbit-Spec/ASUS_Router_Icon)
+[![ASUSGO](https://img.shields.io/badge/ASUSGO-华硕软件中心-D91E18?style=flat-square&logo=asus&logoColor=white)](https://github.com/Rabbit-Spec/IconHub-ASUSGO)
+[![iStoreOS](https://img.shields.io/badge/iStoreOS-OpenWrt插件-00B4D8?style=flat-square&logo=openwrt&logoColor=white)](https://github.com/Rabbit-Spec/IconHub-iStoreOS)<br>
+- **5,380+ 设备图库（`ASUS_Router_Icon`）**：收录 22 个主品牌分类与 90 个细分目录（覆盖 Apple、小米、华为、荣耀、OPPO/OnePlus、vivo/iQOO、联想、三星、LG、Google、微软、米家与主流 IoT、NAS、交换机及游戏主机等），支持中英文、全拼与拼音首字母组合搜索及本地图上传裁切。
+- **华硕软件中心版（`IconHub-ASUSGO`）**：纯脚本五平台通用（`hnd`/`mtk`/`qca`/`ipq32`/`ipq64`），直接通过原厂接口落盘并刷新 `usericon_md5.json`，实现 Web 后台与 ASUS Router 手机 App 双端同步生效。
+- **OpenWrt / iStoreOS 版（`IconHub-iStoreOS`）**：`PKGARCH:=all` 全架构通用（支持 `.ipk` / `.apk`），内置独立 LuCI 管理页、QuickStart 与 MaoFan/Argon/Bootstrap 多主题自动适配，支持 IPv4/IPv6 设备聚合与 DHCP 静态绑定。
 
 ### [🌐 iStoreOS_Flow](https://github.com/Rabbit-Spec/iStoreOS_Flow)
 **专为 iStoreOS (OpenWrt) 打造的 Home Assistant 监控面板**
